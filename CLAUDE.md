@@ -6,6 +6,7 @@ Workflow: `~/Rust/dev-workflow/WORKFLOW.md`. `design/` = plans and parking lot (
 
 | File | Authoritative for |
 |---|---|
+| `STATUS.md` | current state, open questions, next steps; read it first |
 | `README.md` | the model, usage, results |
 | `CHANGELOG.md` | release history |
 | `design/TODO.md` | planned work, validation work, open simulation items |
