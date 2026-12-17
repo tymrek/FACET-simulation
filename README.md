@@ -467,7 +467,7 @@ registry is `src/provenance.rs` and is served in `/api/status` as
 Nothing in FACET has been validated against flight hardware. The figures
 that would need engineering work to validate (stray light, thermal and
 structural pointing error, optical link budgets, photometric systematics,
-real demand) are listed as validation work in TODO.md.
+real demand) are listed as validation work in `design/TODO.md`.
 
 ### Notes on the models
 
@@ -1196,7 +1196,7 @@ sky; the public page shows a plain-language card.
 FACET discovery here needs one trailed 60 s exposure from a single telescope.
 Synthetic tracking (shift-and-stack of many short frames along trial
 velocities) is not modelled, and neither is sunward stray light near the
-Sun keep-out edge (see `TODO.md`). Both matter most for exactly the sunward
+Sun keep-out edge (see `design/TODO.md`). Both matter most for exactly the sunward
 presets, in opposite directions: synthetic tracking would find fainter objects,
 and stray light would raise the background. The ground model is a generic
 composite with assumed parameters, not any real survey.
